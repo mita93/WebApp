@@ -12,6 +12,7 @@ namespace Original_App.Server.Application
     {
         public static IServiceCollection ConfigureApplicationServices(this IServiceCollection services)
         {
+            // Todo: Add application services registrations
 
             return services;
         }
